@@ -1,0 +1,39 @@
+{
+  "name": "pi-rewind-extension",
+  "version": "0.1.0",
+  "description": "Claude Code-style /rewind for Pi with conversation rewind and tracked file snapshots.",
+  "type": "module",
+  "packageManager": "bun@1.3.11",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/trotsky1997/pi-rewind-extension.git"
+  },
+  "homepage": "https://github.com/trotsky1997/pi-rewind-extension",
+  "bugs": {
+    "url": "https://github.com/trotsky1997/pi-rewind-extension/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension"
+  ],
+  "scripts": {
+    "test": "bun test",
+    "check": "bun test",
+    "test:e2e": "python scripts/e2e_rewind.py"
+  },
+  "dependencies": {
+    "zod": "^4.3.6"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^24.7.2",
+    "bun-types": "^1.3.0"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  }
+}
